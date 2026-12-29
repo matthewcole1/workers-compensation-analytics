@@ -1,0 +1,8 @@
+validation_rule,flagged_records,percentage
+missing_accident_date,163,0.35095273979976316
+missing_assembly_date,0,0.0
+negative_assembly_lag,86,0.18516524921950694
+age_requires_review,176,0.3789428356120142
+negative_weekly_wage,0,0.0
+zero_weekly_wage,30621,65.92959414361073
+negative_hearing_count,0,0.0

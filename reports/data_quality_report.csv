@@ -1,0 +1,15 @@
+column,data_type,missing_count,missing_percentage,unique_values
+controverted_date,str,43713,94.11777371084078,405
+ancr_date,str,25677,55.284745397782316,705
+accident_date,str,163,0.35095273979976316,1011
+claim_identifier,str,0,0.0,46445
+assembly_date,str,0,0.0,273
+age_at_injury,str,0,0.0,82
+average_weekly_wage,str,0,0.0,13267
+claim_injury_type,str,0,0.0,8
+carrier_name,str,0,0.0,1
+carrier_type,str,0,0.0,1
+injured_in_county_name,str,0,0.0,63
+hearing_count,str,0,0.0,17
+highest_process,str,0,0.0,6
+atty_rep_ind,str,0,0.0,2
